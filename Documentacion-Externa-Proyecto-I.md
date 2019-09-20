@@ -21,4 +21,6 @@ Descrito también de otra forma, Para representar el estado del circuito en memo
 
 **E) Descripción detallada de los algoritmos desarrollados:**
 
+
+
 **F)Problemas encontrados en forma de bugs de github:** 
