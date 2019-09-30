@@ -24,14 +24,22 @@ Ya que para utilizar los datos de compuertas anteriores, lo que se realiza es un
 
 Para finalizar, podríamos resumir todo esto así, para representar el estado del circuito en memoria, se ha diseñado una lista que permita representar las compuertas y sus interconexiones. Es decir, conforme se agregan compuertas al diseño, se agrega un nuevo nodo en la lista el cual podrá utilizar los datos almacenados dentro de otros nodos, esto pudiendo variar de acuerdo al tipo de compuerta.
 
-**E) Descripción detallada de los algoritmos desarrollados: **
+**E) Descripción detallada de los algoritmos desarrollados:**
 
-Para la realización del proyecto, se llevaron a cabo los siguientes pasos, o algortimos:
+Para la realización del proyecto, se llevaron a cabo los siguientes pasos:
+
 Para empezar, se utilizo el patrón de diseño MVC, o modelo vista controlador. Por ende, el proyecto se organizo en tres paquetes.
-Para el primer paquete, o sea, el Modelo, para empezar, fue necesario crear la clase principal, la cual es la clase compuerta lógica, con sus respectivos atributos que básicamente son 3, los cuales son las 2 entradas y una salida, excepto la compuerta Not que solo tiene una entrada, luego,a partir de esta clase, se crearon las clases hijas, las cuales son 7, una por cada tipo de compuerta a utilizar. Estas heredan los atributos y métodos de la clase padre, a partir de esto se  
+
+Para el primer paquete, o sea, el Modelo, para empezar, fue necesario crear la clase principal, la cual es la clase compuerta lógica, con sus respectivos atributos que básicamente son 3, los cuales son las 2 entradas y una salida, excepto la compuerta Not que solo tiene una entrada, luego,a partir de esta clase, se crearon las clases hijas, las cuales son 7, una por cada tipo de compuerta a utilizar. Estas heredan los atributos y métodos de la clase padre, a partir de esto se sobreescriben los métodos de la clase principal, adaptándolos de acuerdo a cada compuerta. Ademas se crea la clase Nodo, la cual es necesaria para poder, crear la lista en el controlador.
+
+Para el segundo paquete, Controlador,se procedió a implementar las clases creadas en en el Modelo, creando una lista para guardar las compuertas en ella, primero, se creo un método encargado de ingresar o almacenar las compuertas en la lista, luego un metodo para recorrer la lista y mostrar los datos de cada compuerta en ella, luego método para recorrer la lista y mostrar la tabla de verdad de la compuertas en ella, y por ultimo, un método para poder interconectar las compuertas. 
+
+Para el ultimo paquete, Vista, que básicamente es la interfaz gráfica, encargada de la interacción del usuarios con las funciones creadas, se empezó por agregar las compuertas a utilizar, seguido de los métodos encargados dela interacción con las compuertas, y luego se crearon métodos encargados del movimiento de las compuertas, seguido por la creación de las funciones para las lineas de conexión que permitirán interconectar las compuertas gráficamente y por ultimo se crearon métodos encargados de mostrar los resultados de las compuertas con determinadas salidas y de generar y mostrar sus tablas de verdad. 
+
+Así, siguiendo estos pasos secuencialmente, fue como se logro desarrollar la realización del proyecto efectivamente.  
 
 
 
-**F)Problemas encontrados en forma de bugs de github: ** 
+**F)Problemas encontrados en forma de bugs de github:** 
 
 https://github.com/juanpcs/Editor-de-Diagramas-de-circuitos/issues
