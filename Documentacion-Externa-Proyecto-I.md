@@ -5,7 +5,11 @@
 
 Se solicita Implementar una aplicación que permite la edición de diagramas lógicos construidos a partir de compuertas lógicas ofrecidas por el sistema y otras construcciones pre construidas por los usuarios. Esto, utilizando estructuras de datos, algoritmos y patrones de diseño, vistos en clase.
 
-**Diagrama de clases:**
+**B)Planficación y administración del proyecto:**
+
+
+
+**C)Diagrama de clases:**
 
 https://github.com/juanpcs/Editor-de-Diagramas-de-circuitos/blob/master/Diagrama%20de%20clases.png 
 
