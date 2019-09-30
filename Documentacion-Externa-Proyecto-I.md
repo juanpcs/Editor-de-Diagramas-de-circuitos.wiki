@@ -7,7 +7,7 @@ Se solicita Implementar una aplicación que permite la edición de diagramas ló
 
 **B)Planficación y administración del proyecto:**
 
-
+https://github.com/juanpcs/Editor-de-Diagramas-de-circuitos/projects/1
 
 **C)Diagrama de clases:**
 
